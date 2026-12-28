@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.1.1] - 2026-12-29
+
+### Changed
+- 定位文案统一为：dsh-capture-export 是 DeepSeek Harness 的快速视频录制→AI增强→高清扫描→数据导出插件：把软件界面里的表格，通过“边滚动边录像 + 多帧择优本地高清增强 + profile 驱动 OCR 列对齐去重”，变成可验收的 CSV/JSON 数据文件。
+
 ## [1.1.0] - 2026-12-29
 
 ### Added

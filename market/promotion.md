@@ -1,5 +1,9 @@
 # dsh-capture-export 推广文案
 
+**一句话定位**
+
+> dsh-capture-export 是 DeepSeek Harness 的快速视频录制→AI增强→高清扫描→数据导出插件：把软件界面里的表格，通过“边滚动边录像 + 多帧择优本地高清增强 + profile 驱动 OCR 列对齐去重”，变成可验收的 CSV/JSON 数据文件。
+
 **版本A（短，市场/社区推荐位）**
 
 > 有些数据只能在软件界面里看？用 `dsh-capture-export` 把屏幕表格变成可验收的数据文件：**快速视频录制**（滚动截图+同步录像证据链）→ **AI增强**（录像多帧清晰度择优+CLAHE对比度+2×超分+USM锐化，本地确定性非生成式）→ **高清扫描**（profile 定义 ROI/列/正则/质量门，RapidOCR 列对齐去重）→ **数据导出**（CSV+JSON+quality.json）。纯本地零网络、不删原始证据、不自动下单；导出目录直接接入 `dsh-autonomy-core` 数据源接口共同使用。
