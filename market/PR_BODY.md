@@ -1,11 +1,11 @@
 ## Add plugin: dsh-capture-export
 
 **Repo:** https://github.com/zhangyukum/dsh-capture-export
-**Release:** https://github.com/zhangyukum/dsh-capture-export/releases/tag/v1.1.1
+**Release:** https://github.com/zhangyukum/dsh-capture-export/releases/tag/v1.1.2
 **Category:** workflow
 
 ### 简介
-dsh-capture-export 是 DeepSeek Harness 的快速视频录制→AI增强→高清扫描→数据导出插件：把软件界面里的表格，通过“边滚动边录像 + 多帧择优本地高清增强 + profile 驱动 OCR 列对齐去重”，变成可验收的 CSV/JSON 数据文件。
+dsh-capture-export 是 量化交易和无法后台静默工作的多软件同时工作出现抢前台拿数据时必备的武器，快速录像-高清扫描→数据导出插件：把软件界面里的表格，通过“边滚动边录像 + 多帧择优本地高清增强 + profile 驱动 OCR 列对齐去重”，变成可验收的 CSV/JSON 数据文件。
 
 给需要“录屏保存后获取表格数据”的用户准备：窗口滚动截图 + 同步录像证据链 → 录像多帧清晰度择优 + 本地高清增强 → profile 驱动高清 OCR 对齐/去重/质量门 → 导出 CSV/JSON，导出目录可直接接入 `dsh-autonomy-core` 的 directory 数据源接口。
 

@@ -70,7 +70,7 @@ export function apply(ctx, config = {}) {
         name: 'capture-export',
         order: 48,
         title: '数据源录制导出（dsh-capture-export）',
-        text: 'dsh-capture-export 是 DeepSeek Harness 的快速视频录制→AI增强→高清扫描→数据导出插件：把软件界面里的表格，通过“边滚动边录像 + 多帧择优本地高清增强 + profile 驱动 OCR 列对齐去重”，变成可验收的 CSV/JSON 数据文件。用于需要"快速视频录制→AI增强→高清扫描→数据导出"的用户（可选辅助插件）：capture_record（窗口滚动截图+同步录像+manifest）、capture_enhance（录像多帧清晰度择优+CLAHE对比度+Lanczos 2×超分+USM锐化，非生成式AI，不伪造数据）、capture_table（按 profile ROI/列定义高清 OCR→去重→质量门 CSV/JSON）、capture_text（单图高清 OCR）。导出目录可直接接入 dsh-autonomy-core 的 directory 数据源接口。不删原始截图/录像；需要可见目标窗口与含 opencv/rapidocr/onnxruntime 的 Python 环境；不自动下单、不联网。',
+        text: 'dsh-capture-export 是 量化交易和无法后台静默工作的多软件同时工作出现抢前台拿数据时必备的武器，快速录像-高清扫描→数据导出插件：把软件界面里的表格，通过“边滚动边录像 + 多帧择优本地高清增强 + profile 驱动 OCR 列对齐去重”，变成可验收的 CSV/JSON 数据文件。用于需要"快速视频录制→AI增强→高清扫描→数据导出"的用户（可选辅助插件）：capture_record（窗口滚动截图+同步录像+manifest）、capture_enhance（录像多帧清晰度择优+CLAHE对比度+Lanczos 2×超分+USM锐化，非生成式AI，不伪造数据）、capture_table（按 profile ROI/列定义高清 OCR→去重→质量门 CSV/JSON）、capture_text（单图高清 OCR）。导出目录可直接接入 dsh-autonomy-core 的 directory 数据源接口。不删原始截图/录像；需要可见目标窗口与含 opencv/rapidocr/onnxruntime 的 Python 环境；不自动下单、不联网。',
       })
     }
   } catch {}
