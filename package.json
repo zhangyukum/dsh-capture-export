@@ -1,0 +1,56 @@
+{
+  "name": "dsh-capture-export",
+  "version": "1.1.0",
+  "description": "Fast video capture → AI enhancement → HD scan → data export plugin for DeepSeek Harness (DSH): scroll-capture screenshots with synchronized video evidence, multi-frame sharpest selection + CLAHE/Lanczos/USM local HD enhancement (non-generative), profile-driven RapidOCR table export with column alignment/dedupe/quality gate, and single-image OCR. 快速视频录制→AI增强→高清扫描→数据导出插件：先录像保存，再智能择优增强高清扫描导出 CSV/JSON，可直接接入 dsh-autonomy-core 数据源接口。",
+  "type": "module",
+  "main": "index.js",
+  "exports": { ".": "./index.js" },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "scripts",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "screenshots.json"
+  ],
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "screen-capture",
+    "video-capture",
+    "ocr",
+    "table-export",
+    "rapidocr",
+    "image-enhance",
+    "data-source",
+    "快速视频录制",
+    "AI增强",
+    "高清扫描",
+    "数据导出",
+    "录屏",
+    "高清OCR"
+  ],
+  "license": "MIT",
+  "author": "煜坤仁兄",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zhangyukum/dsh-capture-export"
+  },
+  "homepage": "https://github.com/zhangyukum/dsh-capture-export#readme",
+  "bugs": {
+    "url": "https://github.com/zhangyukum/dsh-capture-export/issues"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.4.0-rc.1 <0.5.0-0",
+    "node": ">=18",
+    "python": ">=3.10"
+  }
+}

@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+*.pyo
+smoke_test.mjs

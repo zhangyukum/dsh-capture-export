@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101624"/>
+      <stop offset="1" stop-color="#1b2b46"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f59e0b"/>
+      <stop offset="1" stop-color="#ef4444"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" rx="22" fill="url(#bg)"/>
+  <text x="48" y="78" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="38" font-weight="700" fill="#f8fafc">dsh-capture-export</text>
+  <text x="48" y="116" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="20" fill="#94a3b8">快速视频录制 → AI增强 → 高清扫描 → 数据导出</text>
+  <rect x="48" y="150" width="864" height="330" rx="16" fill="#131c2c" stroke="#2c3f5e"/>
+  <rect x="76" y="182" width="240" height="110" rx="12" fill="#0f1b2e" stroke="#334a6b"/>
+  <text x="92" y="212" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="16" fill="#fbbf24">1. capture_record</text>
+  <text x="92" y="238" font-family="Consolas, monospace" font-size="13" fill="#cbd5e1">shots/p001.png ...</text>
+  <text x="92" y="260" font-family="Consolas, monospace" font-size="13" fill="#cbd5e1">video.mp4 + manifest.json</text>
+  <text x="360" y="222" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="24" fill="#64748b">→</text>
+  <rect x="420" y="182" width="220" height="110" rx="12" fill="#0f1b2e" stroke="#334a6b"/>
+  <text x="436" y="212" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="16" fill="#fbbf24">2. capture_table</text>
+  <text x="436" y="238" font-family="Consolas, monospace" font-size="13" fill="#cbd5e1">profile: ROI/列/正则/质量门</text>
+  <text x="436" y="260" font-family="Consolas, monospace" font-size="13" fill="#cbd5e1">RapidOCR upscale → 对齐去重</text>
+  <text x="660" y="222" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="24" fill="#64748b">→</text>
+  <rect x="700" y="182" width="186" height="110" rx="12" fill="#0f1b2e" stroke="#334a6b"/>
+  <text x="716" y="212" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="16" fill="#fbbf24">3. CSV 导出</text>
+  <text x="716" y="238" font-family="Consolas, monospace" font-size="13" fill="#cbd5e1">out/*.csv</text>
+  <text x="716" y="260" font-family="Consolas, monospace" font-size="13" fill="#cbd5e1">quality.json</text>
+  <rect x="76" y="320" width="810" height="70" rx="12" fill="#0f1b2e" stroke="#2c3f5e"/>
+  <text x="96" y="350" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="16" fill="#cbd5e1">导出目录 → dsh-autonomy-core 的 directory 数据源接口 → 与自动化插件共同使用</text>
+  <text x="96" y="374" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="14" fill="#94a3b8">纯本地零网络 · 不删原始截图/录像 · AI 生成式修补为后续增强项</text>
+  <rect x="76" y="410" width="810" height="14" rx="7" fill="#1e293b"/>
+  <rect x="76" y="410" width="720" height="14" rx="7" fill="url(#bar)"/>
+  <text x="76" y="456" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="15" fill="#94a3b8">smoke test 14 PASS / 0 FAIL · capture_table 正/负例均用真实 RapidOCR 实测</text>
+</svg>

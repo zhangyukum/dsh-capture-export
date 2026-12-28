@@ -1,0 +1,6 @@
+- insert:
+    - id: capture-export
+      name: 'dsh-capture-export'
+      config:
+        dataDir: ''
+        python: 'python'
